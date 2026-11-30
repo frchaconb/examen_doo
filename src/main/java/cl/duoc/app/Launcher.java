@@ -1,4 +1,4 @@
-package cl.duoc.tecnorescate;
+package cl.duoc.app;
 
 import javafx.application.Application;
 
