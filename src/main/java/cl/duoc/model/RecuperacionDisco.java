@@ -1,4 +1,4 @@
 package cl.duoc.model;
 
-public class RecuperacionDisco {
+public class RecuperacionDisco extends OrdenRecuperacion implements Resumible{
 }
