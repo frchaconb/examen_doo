@@ -2,7 +2,7 @@ package cl.duoc.model;
 
 public interface Resumible {
 
-    public void obtenerResumen();
+    double calcularValor();
+    String obtenerResumen();
 
-    public abstract double calcularValor();
 }

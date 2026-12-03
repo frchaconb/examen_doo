@@ -33,7 +33,7 @@ public abstract class OrdenRecuperacion {
         if (descripcion == null || descripcion.isBlank()) {
             throw new IllegalArgumentException("La descripción no puede estar vacía.");
         }
-        this.descripcion = descripcion;
+        this.descripcion = descripcion.trim(); // agregue trim para eliminar espacios
     }
 
     public int getCantidadEquipos() {
