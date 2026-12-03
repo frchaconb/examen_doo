@@ -1,8 +1,10 @@
-module cl.duoc.app {
+module cl.duoc.repository {
     requires javafx.controls;
     requires javafx.fxml;
 
 
-    opens cl.duoc.app to javafx.fxml;
-    exports cl.duoc.app;
+    opens cl.duoc.repository to javafx.fxml;
+    exports cl.duoc.repository;
+    exports cl.duoc.controller;
+    opens cl.duoc.controller to javafx.fxml;
 }

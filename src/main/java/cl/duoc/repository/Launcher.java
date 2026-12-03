@@ -1,4 +1,4 @@
-package cl.duoc.app;
+package cl.duoc.repository;
 
 import javafx.application.Application;
 
