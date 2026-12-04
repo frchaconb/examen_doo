@@ -1,14 +1,13 @@
 package cl.duoc.model;
 
-public class RecuperacionDisco extends OrdenRecuperacion {
-
-    public static final String[] PRIORIDAD = {"Normal", "Urgente"};
+public class RecuperacionDisco extends OrdenRecuperacion implements Resumible{
 
     private int gigabytes;
     private String prioridad;
 
-    public RecuperacionDisco(int numeroCodigo, String descripcion, int cantidadEquipos, Solicitante solicitante, String estado, int gigabytes, String prioridad) {
-        super(numeroCodigo, descripcion, cantidadEquipos, solicitante, estado);
+    public RecuperacionDisco(int numeroCodigo, String descripcion, int cantidadEquipos, String estado,
+                             Solicitante solicitante, int gigabytes, String prioridad) {
+        super(numeroCodigo, descripcion, cantidadEquipos, estado, solicitante);
         this.gigabytes = gigabytes;
         this.prioridad = prioridad;
     }
@@ -53,6 +52,10 @@ public class RecuperacionDisco extends OrdenRecuperacion {
         return getCantidadEquipos() * gigabytes * (double) tarifa;
     }
 
+    public String getCodigoFormateado() {
+        return String.valueOf(getCodigo());
+    }
+
     @Override
     public String obtenerResumen() {
         return "Código: " + getCodigoFormateado()
@@ -62,4 +65,5 @@ public class RecuperacionDisco extends OrdenRecuperacion {
                 + " | Estado: " + getEstado()
                 + " | Valor: $" + calcularValor();
     }
+
 }

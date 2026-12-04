@@ -15,6 +15,6 @@ public class MainController {
 
     @FXML
     protected void onSolicitud() {
-        SolicitudController controller = Navegador.navegar("about-view.fxml","Solicitud");
+        SolicitudController controller = Navegador.navegar("about-view.fxml","Registrar Solicitud");
     }
 }

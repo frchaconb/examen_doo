@@ -1,14 +1,16 @@
 package cl.duoc.model;
 
-public class RecuperacionMemoria extends OrdenRecuperacion{
+public class RecuperacionMemoria extends OrdenRecuperacion implements Resumible{
 
     private static final String[] ENTREGA = {"Digital", "Copia Física"};
+    private static final String[] MEDIO = {"USB", "SD"};
 
     private String medio;
     private String entrega;
 
-    public RecuperacionMemoria(int numeroCodigo, String descripcion, int cantidadEquipos, Solicitante solicitante, String estado, String medio, String entrega) {
-        super(numeroCodigo, descripcion, cantidadEquipos, solicitante, estado);
+    public RecuperacionMemoria(int numeroCodigo, String descripcion, int cantidadEquipos, String estado,
+                               Solicitante solicitante, String medio, String entrega) {
+        super(numeroCodigo, descripcion, cantidadEquipos, estado, solicitante);
         this.medio = medio;
         this.entrega = entrega;
     }
@@ -24,7 +26,14 @@ public class RecuperacionMemoria extends OrdenRecuperacion{
         if (medio == null || medio.isBlank()) {
             throw new IllegalArgumentException("El medio no puede estar vacío.");
         }
-        this.medio = medio.trim();
+        String valorLimpio = medio.trim();
+        for (String opcion : MEDIO) {
+            if (opcion.equalsIgnoreCase(valorLimpio)) {
+                this.medio = opcion;
+                return;
+            }
+        }
+        throw new IllegalArgumentException("El medio debe ser USB o SD.");
     }
 
     public String getEntrega() {
@@ -32,7 +41,7 @@ public class RecuperacionMemoria extends OrdenRecuperacion{
     }
 
     public void setEntrega(String entrega) {
-        if (entrega == null) {
+        if (entrega == null || entrega.isBlank()) {
             throw new IllegalArgumentException("El tipo de entrega no puede ser nulo.");
         }
         String valorLimpio = entrega.trim(); // esto es para limpiar los espacios en bordes
@@ -70,6 +79,10 @@ public class RecuperacionMemoria extends OrdenRecuperacion{
 
     }
 
+    public String getCodigoFormateado() {
+        return String.valueOf(getCodigo());
+    }
+
     @Override
     public String obtenerResumen() {
         return "Código: " + getCodigoFormateado()
@@ -79,4 +92,5 @@ public class RecuperacionMemoria extends OrdenRecuperacion{
                 + " | Estado: " + getEstado()
                 + " | Valor: $" + calcularValor();
     }
+
 }
