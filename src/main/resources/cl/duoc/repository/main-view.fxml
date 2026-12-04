@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="520.0" prefWidth="860.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.controller.MainController">
+   <top>
+   
+                      <Label maxWidth="1.7976931348623157E308" style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-background-color: #164b75; -fx-text-fill: white; -fx-padding: 12;" text="Servicio TecnoRescate - Ordenes">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+   </top>
+   <center>
+      <VBox prefHeight="461.0" prefWidth="884.0" spacing="12.0" style="-fx-padding: 20;" BorderPane.alignment="CENTER">
+         <children>
+            <Button onAction="#onSolicitud" text="Ir a Registrar" />
+            <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+              <columns>
+                <TableColumn fx:id="colCodigo" prefWidth="167.0" text="Codigo" />
+                <TableColumn fx:id="colTipo" prefWidth="163.0" text="Tipo" />
+                  <TableColumn fx:id="colSolicitante" prefWidth="165.0" text="Solicitante" />
+                  <TableColumn fx:id="colEstado" prefWidth="162.0" text="Estado" />
+                  <TableColumn fx:id="colValor" prefWidth="162.0" text="Valor" />
+              </columns>
+            </TableView>
+         </children>
+      </VBox>
+   </center>
+</BorderPane>

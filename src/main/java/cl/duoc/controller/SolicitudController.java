@@ -7,6 +7,6 @@ public class SolicitudController {
 
     @FXML
     public void onBack() {
-        Navegador.navegar("hello-view.fxml","Solicitudes");
+        Navegador.navegar("main-view.fxml","Solicitudes");
     }
 }

@@ -14,7 +14,7 @@ public class App extends Application {
         stage.setMinHeight(600);
         stage.setMinWidth(800);
 
-        MainController controlador = Navegador.navegar("hello-view.fxml","Ordenes");
+        MainController controlador = Navegador.navegar("main-view.fxml","Ordenes");
         stage.show();
     }
 }
