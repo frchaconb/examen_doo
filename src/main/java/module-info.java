@@ -1,6 +1,7 @@
 module cl.duoc.repository {
     requires javafx.controls;
     requires javafx.fxml;
+    requires java.sql;
 
 
     opens cl.duoc.repository to javafx.fxml;

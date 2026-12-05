@@ -12,5 +12,5 @@ public interface OrdenDAO {
 
     void actualizar(OrdenRecuperacion orden) throws PersistenciaException;
 
-    void eliminar(OrdenRecuperacion orden) throws PersistenciaException;
+    void eliminar(int codigo) throws PersistenciaException;
 }
