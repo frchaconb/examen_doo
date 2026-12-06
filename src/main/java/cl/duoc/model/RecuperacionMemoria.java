@@ -8,9 +8,9 @@ public class RecuperacionMemoria extends OrdenRecuperacion implements Resumible{
     private String medio;
     private String entrega;
 
-    public RecuperacionMemoria(int numeroCodigo, String descripcion, int cantidadEquipos, String estado,
+    public RecuperacionMemoria(int codigo, String descripcion, int cantidadEquipos, String estado,
                                Solicitante solicitante, String medio, String entrega) {
-        super(numeroCodigo, descripcion, cantidadEquipos, estado, solicitante);
+        super(codigo, descripcion, cantidadEquipos, estado, solicitante);
         this.medio = medio;
         this.entrega = entrega;
     }
@@ -67,7 +67,7 @@ public class RecuperacionMemoria extends OrdenRecuperacion implements Resumible{
         }
 
         int recargoEntrega;
-        if ("Copia Física".equalsIgnoreCase(entrega) || "Copia Fisica".equalsIgnoreCase(entrega)) {
+        if ("Copia Física".equalsIgnoreCase(entrega)) {
             recargoEntrega = 500;
         } else if ("Digital".equalsIgnoreCase(entrega)) {
             recargoEntrega = 0;

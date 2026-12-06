@@ -5,9 +5,9 @@ public class RecuperacionDisco extends OrdenRecuperacion implements Resumible{
     private int gigabytes;
     private String prioridad;
 
-    public RecuperacionDisco(int numeroCodigo, String descripcion, int cantidadEquipos, String estado,
+    public RecuperacionDisco(int codigo, String descripcion, int cantidadEquipos, String estado,
                              Solicitante solicitante, int gigabytes, String prioridad) {
-        super(numeroCodigo, descripcion, cantidadEquipos, estado, solicitante);
+        super(codigo, descripcion, cantidadEquipos, estado, solicitante);
         this.gigabytes = gigabytes;
         this.prioridad = prioridad;
     }

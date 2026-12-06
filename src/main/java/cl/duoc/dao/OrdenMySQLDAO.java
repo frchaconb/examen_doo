@@ -31,7 +31,7 @@ public class OrdenMySQLDAO implements OrdenDAO{
             String query = "DELETE FROM WHERE ";
             PreparedStatement del = conexion.prepareStatement(query);
             del.setString();
-            del.executeUpdate()
+            del.executeUpdate();
         } catch (Exception e) {
             System.out.println("Error al eliminar." + e.getMessage());
         }
