@@ -16,18 +16,33 @@ import javafx.scene.control.TableView;
 
 public class MainController {
 
-    @FXML private TableView<OrdenRecuperacion> tabla;
-    @FXML private TableColumn<OrdenRecuperacion, Integer> colCodigo;
-    @FXML private TableColumn<OrdenRecuperacion, String> colTipo;
-    @FXML private TableColumn<OrdenRecuperacion, Solicitante> colSolicitante;
-    @FXML private TableColumn<OrdenRecuperacion, String> colEstado;
-    @FXML private TableColumn<Resumible, Double> colValor;
+    @FXML
+    private TableView<OrdenRecuperacion> tabla;
+    @FXML
+    private TableColumn<OrdenRecuperacion, Integer> colCodigo;
+    @FXML
+    private TableColumn<OrdenRecuperacion, String> colTipo;
+    @FXML
+    private TableColumn<OrdenRecuperacion, Solicitante> colSolicitante;
+    @FXML
+    private TableColumn<OrdenRecuperacion, String> colEstado;
+    @FXML
+    private TableColumn<Resumible, Double> colValor;
 
     @FXML
     protected void onSolicitud() {
-        Navegador.navegar("about-view.fxml","Registrar Solicitud");
+        Navegador.navegar("test.fxml", "Registrar Solicitud");
+    }                       //cambie el fxml ya que hice otro para testear es probable que lo mantengamos
+    // completar metodos(botones)
+    @FXML
+    private void onEditar(){
+
     }
 
+    @FXML
+    private void onEliminar(){
+
+    }
     public void initialize() {
         colCodigo.setCellValueFactory(c -> new SimpleObjectProperty<>(c.getValue().getCodigo()));
         colTipo.setCellValueFactory(c -> new SimpleStringProperty(c.getValue().getDescripcion()));
