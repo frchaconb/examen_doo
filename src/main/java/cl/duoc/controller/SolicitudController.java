@@ -147,7 +147,7 @@ public class SolicitudController {
             limpiarFormulario();
             mostrarExito("Orden registrada correctamente. Código: REC-" + String.format("%04d", orden.getCodigo()));
         } catch (RuntimeException e) {
-            mostrarError(mensaje(e)); // no tengo idea porque da error aqui xd
+            mostrarError(e.getMessage());
         }
     }
 
@@ -161,9 +161,10 @@ public class SolicitudController {
             limpiarFormulario();
             mostrarExito("Orden actualizada correctamente.");
         } catch (RuntimeException e) {
-            mostrarError(mensaje(e)); // aqui igual
+            mostrarError(e.getMessage());
         }
     }
+
     // metodos de apoyo agregados
 
     private void mostrarError(String mensaje) {

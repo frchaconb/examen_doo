@@ -8,7 +8,7 @@ public abstract class OrdenRecuperacion {
     private String estado;
     private Solicitante solicitante;
 
-    public static final String[] ESTADO = {"Pendiente", "En proceso", "Finalizado"};
+    public static final String[] ESTADO = {"Pendiente", "En proceso", "Finalizada"};
 
     protected OrdenRecuperacion(int codigo, String descripcion, int cantidadEquipos,
                                 String estado, Solicitante solicitante) {

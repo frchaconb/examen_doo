@@ -3,11 +3,13 @@ module cl.duoc.repository {
     requires javafx.fxml;
     requires java.sql;
 
-
     opens cl.duoc.repository to javafx.fxml;
+    opens cl.duoc.controller to javafx.fxml;
+    opens cl.duoc.model to javafx.base, javafx.fxml;
+    opens cl.duoc to javafx.fxml;
+
     exports cl.duoc.repository;
     exports cl.duoc.controller;
-    opens cl.duoc.controller to javafx.fxml;
+    exports cl.duoc.model;
     exports cl.duoc;
-    opens cl.duoc to javafx.fxml;
 }
