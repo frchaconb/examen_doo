@@ -5,7 +5,7 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="520.0" prefWidth="860.0" style="-fx-background-color: #f5f7fa;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<BorderPane styleClass="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="520.0" prefWidth="860.0" style="-fx-background-color: #f5f7fa;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
    <top>
       <Label maxWidth="1.7976931348623157E308" style="-fx-background-color: #164b75; -fx-text-fill: white; -fx-padding: 12; -fx-font-size: 24; -fx-font-weight: bold;" text="Servicio TecnoRescate - Registrar" />
    </top>
@@ -20,17 +20,17 @@
       </BorderPane>
    </left>
    <center>
-      <VBox prefHeight="461.0" prefWidth="243.0" spacing="9.0" style="-fx-padding: 12;" BorderPane.alignment="CENTER">
+      <VBox styleClass="header" prefHeight="461.0" prefWidth="243.0" spacing="9.0" style="-fx-padding: 12;" BorderPane.alignment="CENTER">
          <children>
             <Label style="-fx-font-size: 16; -fx-font-weight: bold;" text="Formulario" />
             <Label text="Código" />
-            <TextField fx:id="txtCodigo" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="27.0" prefWidth="200.0" />
-            <Label text="Solicitante" />
-            <TextField fx:id="txtSolicitante" maxWidth="-Infinity" prefHeight="27.0" prefWidth="200.0" />
+            <TextField styleClass="text-field" fx:id="txtCodigo" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="27.0" prefWidth="200.0" />
+            <Label text="Nombre Solicitante" />
+            <TextField styleClass="text-field" fx:id="txtSolicitante" maxWidth="-Infinity" prefHeight="27.0" prefWidth="200.0" />
             <Label text="Equipos" />
-            <TextField fx:id="txtEquipos" maxWidth="-Infinity" prefHeight="27.0" prefWidth="200.0" />
+            <TextField styleClass="text-field" fx:id="txtEquipos" maxWidth="-Infinity" prefHeight="27.0" prefWidth="200.0" />
             <Label text="Tipo de orden" />
-            <ComboBox fx:id="cmbTipo" prefWidth="150.0" />
+            <ComboBox styleClass="combo-box" fx:id="cmbTipo" prefWidth="150.0" />
             <HBox alignment="BOTTOM_LEFT" prefHeight="40.0" prefWidth="230.0" spacing="6.0">
                <children>
                   <Button fx:id="btnGuardar" maxHeight="-Infinity" mnemonicParsing="false" onAction="#onGuardar" prefHeight="27.0" prefWidth="80.0" text="Guardar" />
@@ -39,15 +39,15 @@
             </HBox>
             <HBox prefHeight="60.0" prefWidth="230.0" spacing="6.0">
                <children>
-                  <Button fx:id="btnEditar" mnemonicParsing="false" onAction="#onEditar" prefHeight="27.0" prefWidth="80.0" text="Editar" />
-                  <Button fx:id="btnEliminar" mnemonicParsing="false" onAction="#onEliminar" prefHeight="27.0" prefWidth="80.0" text="Eliminar" />
+                  <Button styleClass="button" fx:id="btnEditar" mnemonicParsing="false" onAction="#onEditar" prefHeight="27.0" prefWidth="80.0" text="Editar" />
+                  <Button styleClass="button" fx:id="btnEliminar" mnemonicParsing="false" onAction="#onEliminar" prefHeight="27.0" prefWidth="80.0" text="Eliminar" />
                </children>
             </HBox>
          </children>
       </VBox>
    </center>
    <right>
-      <VBox maxHeight="-Infinity" prefHeight="460.0" prefWidth="532.0" spacing="9.0" style="-fx-padding: 12;" BorderPane.alignment="CENTER">
+      <VBox styleClass="header" maxHeight="-Infinity" prefHeight="460.0" prefWidth="532.0" spacing="9.0" style="-fx-padding: 12;" BorderPane.alignment="CENTER">
          <children>
             <Label style="-fx-font-weight: bold; -fx-background-size: 16;" />
             <Label fx:id="lblMensaje">

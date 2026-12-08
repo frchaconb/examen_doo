@@ -1,0 +1,29 @@
+.header {
+    -fx-background-color: linear-gradient(to right, #102e57, #165c92);
+    -fx-padding: 27 36;
+}
+
+.button {
+    -fx-background-color: #e7edf5;
+    -fx-text-fill: #17395b;
+    -fx-background-radius: 7;
+    -fx-font-weight: bold;
+    -fx-padding: 9 13;
+}
+
+.text-field, .combo-box {
+    -fx-background-radius: 7;
+    -fx-border-radius: 7;
+    -fx-border-color: #d6e0ea;
+    -fx-padding: 5;
+}
+
+.table-view {
+    -fx-background-color: #fff;
+    -fx-border-color: #e3eaf1;
+}
+
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #eef2f8;
+}

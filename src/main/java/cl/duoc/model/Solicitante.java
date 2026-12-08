@@ -50,7 +50,7 @@ public class Solicitante {
 
     public void setCorreo(String correo) {
         if (correo != null && Pattern.matches(FORMATO_CORREO, correo.trim())){ //Nos aseguramos de que el correo no sea nulo
-            this.correo = correo;                                        // y cumpla con el formato.
+            this.correo = correo;                                              // y cumpla con el formato.
         } else {
             throw new IllegalArgumentException("El correo no tiene formato valido.");
         }
