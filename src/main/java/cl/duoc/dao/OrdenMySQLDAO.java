@@ -92,7 +92,6 @@ public class OrdenMySQLDAO implements OrdenDAO {
             gd.setString(2, orden.getDescripcion());
             gd.setInt(3, orden.getCantidadEquipos());
             gd.setString(4, orden.getEstado());
-
             String tipo; // con esto determinamos el tipo de orden
             if (orden instanceof RecuperacionDisco) {
                 tipo = "RecuperacionDisco";
