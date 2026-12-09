@@ -12,11 +12,11 @@ import java.io.IOException;
 public class App extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader loader = new FXMLLoader(App.class.getResource("/view/main-view.fxml"));
+        Navegador.setStage(stage);
+        FXMLLoader loader = new FXMLLoader(App.class.getResource("view/main-view.fxml"));
         Scene scene = new Scene(loader.load());
-        scene.getStylesheets().add(App.class.getResource("/view/estilo.css").toExternalForm());
-
         MainController controlador = Navegador.navegar("main-view.fxml","Ordenes");
+        scene.getStylesheets().add(App.class.getResource("view/estilo.css").toExternalForm());
         stage.show();
     }
 }

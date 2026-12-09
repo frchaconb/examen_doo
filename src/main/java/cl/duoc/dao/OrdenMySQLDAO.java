@@ -31,8 +31,8 @@ public class OrdenMySQLDAO implements OrdenDAO {
         try {
             Connection conexion = ConexionBD.getConnection();
             String query = "SELECT o.codigo,o.descripcion,o.cantidad_equipos,o.estado,o.tipo_orden, " +
-                    "s.solicitante_codigo AS solicitante_codigo,s.nombre,s.correo,d.gigabytes,d.prioridad,m.medio,m.entrega " +
-                    "FROM orden_recuperacion o JOIN solicitante s ON s.codigo=o.codigoSoli " +
+                    "s.codigo AS solicitante_codigo,s.nombre,s.correo,d.gigabytes,d.prioridad,m.medio,m.entrega " +
+                    "FROM orden_recuperacion o JOIN solicitante s ON s.codigo=o.solicitante_codigo " +
                     "LEFT JOIN recuperacion_disco d ON d.codigo=o.codigo " +
                     "LEFT JOIN recuperacion_memoria m ON m.codigo=o.codigo ORDER BY o.codigo";
             PreparedStatement ps = conexion.prepareStatement(query);
