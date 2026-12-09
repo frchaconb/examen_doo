@@ -194,11 +194,11 @@ public class SolicitudController {
 
     private void actualizarCamposPorTipo() {
         boolean disco = "Recuperacion de Disco".equals(cmbTipo.getValue());
-        boolean memoria = "Recuperacion de Memorioa".equals(cmbTipo.getValue());
+        boolean memoria = "Recuperacion de Memoria".equals(cmbTipo.getValue());
         txtGigabytes.setDisable((!disco));
         cmbPrioridad.setDisable((!disco));
-        cmbMedio.setDisable(!memoria);
-        cmbEntrega.setDisable(!memoria);
+        cmbMedio.setDisable((!memoria));
+        cmbEntrega.setDisable((!memoria));
         if (!disco) {
             txtGigabytes.clear();
             cmbPrioridad.getSelectionModel().clearSelection();
