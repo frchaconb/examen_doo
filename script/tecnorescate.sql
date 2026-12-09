@@ -59,3 +59,31 @@ CREATE TABLE recuperacion_memoria (
                                       CONSTRAINT chk_memoria_medio CHECK (medio IN ('USB', 'SD')), -- Permite solo usar estas prioridades
                                       CONSTRAINT chk_memoria_entrega CHECK (entrega IN ('digital', 'copia física')) -- Permite solo usar estas prioridades digital o copia fisica
 );
+
+INSERT INTO solicitante (codigo, nombre, correo) VALUES
+                                                     ('ENT-0001', 'Camila Rojas', 'camila.rojas@gmail.com'),
+                                                     ('ENT-0002', 'matias Tapia', 'matias.tapia@gmail.com'),
+                                                     ('ENT-0003', 'Fernanda Soto', 'fernanda.soto@gmail.com');
+
+
+INSERT INTO orden_recuperacion (codigo, descripcion, cantidad_equipos, estado, tipo_orden, solicitante_codigo) VALUES
+
+                                                                                                                   ('REC-0001', 'SSD NVMe con particion dañada en notebook', 1, 'Pendiente', 'RecuperacionDisco', 'ENT-0001'),
+                                                                                                                   ('REC-0002', 'HDD externo con sectores reasignados', 2, 'En proceso', 'RecuperacionDisco', 'ENT-0002'),
+                                                                                                                   ('REC-0003', 'Disco mecanico de respaldo sin montaje', 1, 'Finalizada', 'RecuperacionDisco', 'ENT-0003'),
+
+
+                                                                                                                   ('REC-0004', 'Pendrive USB no reconocido por el sistema', 1, 'Pendiente', 'RecuperacionMemoria', 'ENT-0001'),
+                                                                                                                   ('REC-0005', 'Tarjeta SD de camara con archivos borrados', 2, 'En proceso', 'RecuperacionMemoria', 'ENT-0002'),
+                                                                                                                   ('REC-0006', 'Memoria USB con sistema de archivos RAW', 1, 'Finalizada', 'RecuperacionMemoria', 'ENT-0003');
+
+INSERT INTO recuperacion_disco (codigo, gigabytes, prioridad) VALUES
+                                                                  ('REC-0001', 120, 'urgente'),
+                                                                  ('REC-0002', 350, 'normal'),
+                                                                  ('REC-0003', 240, 'normal');
+
+
+INSERT INTO recuperacion_memoria (codigo, medio, entrega) VALUES
+                                                              ('REC-0004', 'USB', 'digital'),
+                                                              ('REC-0005', 'SD', 'copia física'),
+                                                              ('REC-0006', 'USB', 'digital');
